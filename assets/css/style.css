@@ -105,10 +105,11 @@ a, button, .hover-web {
   letter-spacing: 3px;
   color: #fff;
   text-shadow: 2px 2px 0 var(--spidey-blue);
+  white-space: nowrap;
 }
 .nav-links {
   display: flex;
-  gap: 2rem;
+  gap: 1.5rem;
   list-style: none;
 }
 .nav-links a {
@@ -246,6 +247,13 @@ section { padding-bottom: 6rem; }
 .comic-panel:hover {
   transform: translate(-4px, -4px);
   box-shadow: 12px 12px 0 var(--spidey-blue);
+}
+
+/* Multiple panels stacked in one section */
+.panel-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
 }
 
 /* Card Specifics */
@@ -434,6 +442,20 @@ section { padding-bottom: 6rem; }
   border-bottom: 2px solid rgba(255,255,255,0.1);
   color: var(--text-main);
 }
+
+.leadership-item + .leadership-item {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 2px dashed rgba(255,255,255,0.2);
+}
+
+/* Publications */
+.publication {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.publication em { color: var(--text-muted); }
 
 .footer {
   text-align: center;

@@ -15,20 +15,20 @@ Welcome to my personal developer portfolio! This project leverages an incredibly
 
 This robust project is deliberately kept lightweight, relying on front-end browser languages without needing heavy node modules. Below is the list of crucial files required to run it:
 
-1. \`index.html\` - The core structural layout of all segments (Hero, Experience, Projects, etc.).
-2. \`assets/css/style.css\` - Features custom comic panel styling, SVG Cursors, Halftone overlays, and grid alignments.
-3. \`assets/js/script.js\` - The engine! Handles the Drag-and-Drop canvas rendering, GSAP integrations, and mobile touch mappings.
-4. \`assets/img/author_profile.jpeg\` - Your main central Hero Graphic portrait.
-5. \`assets/img/portfolio_background.png\` - The cheerful daytime NYC Skyline illustration driving the background aesthetics.
-6. \`assets/docs/shawshubhamV1.pdf\` - Centralized directory for downloadable CV documents.
+1. `index.html` - The core structural layout of all segments (Hero, Experience, Projects, etc.).
+2. `assets/css/style.css` - Features custom comic panel styling, SVG Cursors, Halftone overlays, and grid alignments.
+3. `assets/js/script.js` - The engine! Handles the Drag-and-Drop canvas rendering, GSAP integrations, and mobile touch mappings.
+4. `assets/img/author_profile.jpeg` - Your main central Hero Graphic portrait.
+5. `assets/img/portfolio_background.png` - The cheerful daytime NYC Skyline illustration driving the background aesthetics.
+6. `assets/docs/shawshubham2027_v1.pdf` - Centralized directory for downloadable CV documents.
 
 ## How to Run
 
 Because this project utilizes zero compile frameworks, getting started is practically instantaneous:
 
 1. Clone or download all the files listed above into a single directory.
-2. Open \`index.html\` directly in your browser. 
-3. *Recommendation*: Using an HTTP server (such as Python's \`python -m http.server\` or VS Code's **Live Server** extension) ensures the font files and GSAP CDN scripts load with ideal permissions!
+2. Open `index.html` directly in your browser. 
+3. *Recommendation*: Using an HTTP server (such as Python's `python -m http.server` or VS Code's **Live Server** extension) ensures the font files and GSAP CDN scripts load with ideal permissions!
 
 ---
 
